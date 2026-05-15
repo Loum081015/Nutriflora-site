@@ -1,0 +1,325 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+
+:root{
+    --background-color: #F2E6D8;
+    --principal-color: #CCDBC3;
+    --text-color: #1A1F18;
+    --btn-color: #92CC70;
+    --card-color: #F6f6f6;
+    --dark-green: #205702;
+
+    --font-title: 'IBM Plex Sans', sans-serif;
+    --font-text: 'Lexend', sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: var(--background-color);
+}
+
+h1{
+    font-family: var(--font-title);
+    color: var(--text-color);
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+h2{
+    font-family: var(--font-title);
+    color: var(--text-color);
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+h3{
+    font-family: var(--font-title);
+    color: var(--text-color);
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+p{
+    font-family: var(--font-text);
+    color: var(--text-color);
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+/* telephone*/
+
+.header{
+    background-image: url('./assets/images/background_tel.png');
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header__title{
+    margin: 20px 0 20px 20px;
+    align-self: flex-start;
+    
+}
+
+.text1__header{
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.header__texte{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 20px 0 20px 24px;
+}
+
+.header__btn{
+    background-color: var(--btn-color);
+    color: var(--text-color);
+    font-family: var(--font-text);
+    font-size: 1rem;
+    border-radius: 8px;
+    padding: 16px 32px 16px 32px;
+    border: none;
+    width: fit-content;
+    margin-bottom: 48px;
+}
+
+.steps__title{
+    margin: 48px 20px 24px 20px;
+    text-align: center;
+}
+
+.steps__cards{
+    position: relative;
+    overflow:hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.card1{
+    background-color: var(--principal-color);
+    border-radius: 8px;
+    padding-top: 24px;
+    margin: 0 20px 48px 20px;
+}
+.steps img{
+    margin-top:24px;
+}
+
+.steps p{
+    background-color: var(--card-color);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    padding: 32px 24px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.understand{
+    background-color: var(--principal-color);
+    padding: 48px 20px 0 20px;
+}
+
+.understand__title{
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.understand__box{
+    background-color: var(--background-color);
+    min-height: 348px;
+    padding-left: 24px;
+    padding-right: 24px;
+    margin-top: 24px;
+}
+
+.understand__box img{
+    margin-top: 24px;
+}
+
+.understand__box-title{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-direction: column;
+}
+
+.understand__box h3{
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.understand__tr{
+    border-top-right-radius:48px;
+    border-bottom-left-radius:48px;
+    border-top-left-radius:16px;
+    border-bottom-right-radius:16px;
+}
+
+.understand__tl{
+    border-top-left-radius:48px;
+    border-bottom-right-radius:48px;
+    border-top-right-radius:16px;
+    border-bottom-left-radius:16px;
+}
+
+.understand__ml{
+    border-top-left-radius:16px;
+    border-bottom-right-radius:16px;
+    border-top-right-radius:48px;
+    border-bottom-left-radius:16px;
+}
+
+.understand__mr{
+    border-top-left-radius:48px;
+    border-bottom-right-radius:16px;
+    border-top-right-radius:16px;
+    border-bottom-left-radius:16px;
+}
+
+.understand__end{
+    border-top-left-radius:16px;
+    border-bottom-right-radius:48px;
+    border-top-right-radius:48px;
+    border-bottom-left-radius:48px;
+    min-height:auto;
+    padding: 32px;
+    display: flex;
+    align-content: center;
+    flex-direction: column;
+    gap:16px;
+}
+
+.understand__end img{
+    width: 36px;
+    height: 36px;
+    margin: auto;
+}
+
+.histoire .header p{
+    margin:0 20px 80px 20px;
+    align-self: flex-start;
+}
+
+.section1__text1--img{
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.section1__text1--img img{
+    width: 78%;
+    aspect-ratio: 16/10;
+    border-radius: 32px;
+    z-index: 10;
+    margin-bottom: 40px;
+    margin-top: 34px;
+}
+
+.histoire .section1__title{
+    margin: 20px 42px 20px 34px;
+    text-align: center;
+    background-color: #F2E6D8;
+}
+
+.histoire .rectangle{
+    width: 80%;
+    aspect-ratio: 16/10;
+    border-radius: 32px;
+    position: absolute;
+    top: 34px;
+    left: 42px;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    background-color: #CC7070;
+    opacity: 0.6;
+    transform: rotate(-9deg);
+}
+
+.histoire .section1 p{
+    margin: 0 20px 16px 20px;
+}
+
+.histoire .section2{
+    margin : 100px 20px 100px 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.histoire .section2::before{
+    content: "";
+    position: absolute;
+    top: 80px;
+    bottom: 0;
+    left: 50%;
+    width: 4px;
+    background-color: #ffffff;
+    z-index: -1;
+
+}
+
+.histoire .section2__text{
+    background-color: var(--principal-color);
+    border-top-left-radius: 48px;
+    border-bottom-right-radius: 48px;
+    border-top-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+    padding: 32px;
+    border: solid #ffffff 1px;
+    margin-bottom: 40px;
+}
+
+.histoire .box{
+    background-color: var(--principal-color);
+    display: flex;
+    position: relative;
+    margin-bottom: 40px;
+    border: #ffffff 2px dashed;
+    text-align: right;
+    padding: 16px 40px;
+}
+
+.histoire .box h2{
+    color: var(--dark-green);
+    margin: 8px 0;
+}
+
+.histoire .box img{
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: 40px;
+}
+
+.immersion, .integration{
+    border-top-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+    border-top-right-radius: 16px;
+    border-bottom-left-radius: 48px;
+}
+
+.interface, .realite{
+    border-top-left-radius: 16px;
+    border-bottom-right-radius: 48px;
+    border-top-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+}
+

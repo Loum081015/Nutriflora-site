@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
@@ -13,21 +13,35 @@
     <meta property="og:image:width" content="125">
     <meta property="og:image:height" content="187">
     <title>Nutriflora</title>
-    <link rel="stylesheet" href="styles/app.css">
-    <script src="scripts/app.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
 </head>
 
-<body>
-    <header></header>
+<body class="index">
+    <header class="header">
+        <nav></nav>
+        <h1 class="header__title">Reprenez le contrôle de votre digestion.</h1>
+        <div class="header__texte">
+            <p class="text1__header">Analyser, adapter, aider, 3 actions, 1 application</p>
+            <p class="text2__header">Simplifier votre quotidien, votre alimentation et vos symptômes grâce à une approche 100% personnalisée.</p>
+        </div>
+        <button class="header__btn">
+            <p>Découvrir l'application</p>
+            <a></a>
+        </button>
+    </header>
     <main>
         <div class="steps">
             <h2 class="steps__title">Les 3 étapes clés</h2>
             <div class="steps__cards card1">
                 <h3>Identifiez vos déclencheurs en un clin d'oeil</h3>
                 <img src="./assets/images/picture1_test.png" alt="Visuel de la page aliment de l'application">
-                <p>Plus besoin de douter. Trouvez instantanément les aliments adaptés à votre tolérance.</p>
+                <div>
+                    <p>Plus besoin de douter. Trouvez instantanément les aliments adaptés à votre tolérance.</p>
+                </div>
+                
             </div>
-            <div class="steps__cards card2">
+            <div class="steps__cards card1">
                 <h3>Cuisinez sans stress et sans douleurs</h3>
                 <img src="./assets/images/picture2_test.png" alt="Visuel de la page recette de l'application">
                 <p>Des recettes gourmandes et adaptées à votre profil. Des alternatives pour des recettes plaisirs.</p>
@@ -39,17 +53,17 @@
             </div>
         </div>
         <div class="understand">
-            <h2>Comprendre vos crises</h2>
+            <h2 class="understand__title">Comprendre vos crises</h2>
             <div class="understand__top">
-                <div class="understand__tl">
-                    <div class="understand__tl-title">
+                <div class="understand__tl understand__box">
+                    <div class="understand__tl-title understand__box-title">
                         <img src="./assets/images/stomack_picto.png" alt="Icône d'un estomac">
                         <h3>Vos nerfs intestinaux sont hypersensibles</h3>
                     </div>
                     <p>Le simple fait de manger déclenche un signal naturel dans le corps. Mais chez vous, ce message est perçu comme une alerte rouge, provoquand des spasmes, des douleurs. C'est comme si votre alarme interne était beaucoup trop sensible.</p>
                 </div>
-                <div class="understand__tr">
-                    <div class="understand__tr-title">
+                <div class="understand__tr understand__box">
+                    <div class="understand__tr-title understand__box-title">
                         <img src="./assets/images/gauge_picto.png" alt="Icône d'une jauge">
                         <h3>Votre jauge de tolérance se rempit</h3>
                     </div>
@@ -57,22 +71,22 @@
                 </div>
             </div>
             <div class="understand__middle">
-                <div class="understand__ml">
-                    <div class="understand__ml-title">
+                <div class="understand__ml understand__box">
+                    <div class="understand__ml-title understand__box-title">
                         <img src="./assets/images/sugar_picto.png" alt="Icône d'un sucre">
                         <h3>Certains surcres créent trop de gaz</h3>
                     </div>
                     <p>Les FODMAP's sont des petits sucres difficiles à digérer. Ils fermentent dans votre côlon et créent du gaz. Ce qui gonfle douloureusement votre intestin. une diététicienne peut vous aider à adpater votre alimentation.</p>
                 </div>
-                <div class="understand__mr">
-                    <div class="understand__mr-title">
+                <div class="understand__mr understand__box">
+                    <div class="understand__mr-title understand__box-title">
                         <img src="./assets/images/intestinal-pain_picto.png" alt="Icône d'un intestin douloureux">
                         <h3>La barrière de votre intestin est fragilisée</h3>
                     </div>
                     <p>Normalement, votre paroie intestinale est une vraie forteresse. Chez vous, elle devient parfois poreuse et laisse passer de minuscule fragments. Votre corps se défend en créant une petite inflammation locale.</p>
                 </div>
             </div>
-            <div class="understand__end">
+            <div class="understand__end understand__box ">
                 <img src="./assets/images/bulb_picto.png" alt="Icône d'une ampoule">
                 <p>La bonne nouvelle : Vos aliments ne sont pas vos ennemis. Votre système est déréglé. retrouvez peu à peu une digestion sereine.</p>
             </div>
