@@ -1,5 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+GB+S:ital,wght@0,100..400;1,100..400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
 
 :root{
     --background-color: #F2E6D8;
@@ -65,14 +67,26 @@ p{
 }
 
 .header__title{
-    margin: 20px 0 20px 20px;
-    align-self: flex-start;
-    
+    margin: 20px 0 40px 0;
+    font-size: 4rem;
+    padding-bottom: 40px;
+    align-self:center;
+    font-family: "Caveat", cursive;
+    color: #000000;
+}
+
+.header__title2{
+    font-size: 2rem;
+    margin: 20px 24px 0 24px ;
 }
 
 .text1__header{
     font-size: 1.25rem;
     font-weight: 600;
+}
+
+.text2__header{
+    margin-top: 8px;
 }
 
 .header__texte{
@@ -91,7 +105,10 @@ p{
     padding: 16px 32px 16px 32px;
     border: none;
     width: fit-content;
-    margin-bottom: 48px;
+    margin:48px auto 48px;
+    display: flex;
+    justify-content: center;
+
 }
 
 .steps__title{
@@ -114,6 +131,15 @@ p{
     padding-top: 24px;
     margin: 0 20px 48px 20px;
 }
+
+.card2{
+    background-color: var(--background-color);
+    border: 1px solid var(--text-color);
+    border-radius: 8px;
+    padding-top: 24px;
+    margin: 0 20px 48px 20px;
+}
+
 .steps img{
     margin-top:24px;
 }
@@ -132,7 +158,8 @@ p{
 
 .understand{
     background-color: var(--principal-color);
-    padding: 48px 20px 0 20px;
+    padding: 48px 20px 40px 20px;
+
 }
 
 .understand__title{
@@ -213,9 +240,30 @@ p{
     margin: auto;
 }
 
+.situation{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin: 0 20px 40px 20px;
+}
+
+.situation_gauche--text1, .situation_droite--text1{
+    margin-bottom: 16px;
+}
+
+/*Histoire*/
+
+.histoire .header__title{
+    margin-bottom: 24px;
+    padding: 0;
+}
+
+.histoire .header__title2{
+    margin-bottom: 16px;
+}
+
 .histoire .header p{
     margin:0 20px 80px 20px;
-    align-self: flex-start;
 }
 
 .section1__text1--img{
@@ -234,7 +282,7 @@ p{
 }
 
 .histoire .section1__title{
-    margin: 20px 42px 20px 34px;
+    margin: 60px 0 32px 0;
     text-align: center;
     background-color: #F2E6D8;
 }
@@ -293,7 +341,6 @@ p{
     position: relative;
     margin-bottom: 40px;
     border: #ffffff 2px dashed;
-    text-align: right;
     padding: 16px 40px;
 }
 
@@ -304,22 +351,40 @@ p{
 
 .histoire .box img{
     position: absolute;
-    top: -20px;
-    left: -20px;
+    top: -10px;
+    left: -10px;
     width: 40px;
+    height: auto;
 }
 
 .immersion, .integration{
-    border-top-left-radius: 16px;
+    text-align: left;
+    border-top-left-radius: 48px;
     border-bottom-right-radius: 16px;
     border-top-right-radius: 16px;
     border-bottom-left-radius: 48px;
 }
 
 .interface, .realite{
+    text-align: right;
     border-top-left-radius: 16px;
     border-bottom-right-radius: 48px;
-    border-top-right-radius: 16px;
+    border-top-right-radius: 48px;
     border-bottom-left-radius: 16px;
 }
 
+.footer{
+    background-color: var(--principal-color);
+}
+
+.mise_evidence{
+    color: var(--dark-green);
+}
+
+.mise_evidence-titre{
+    font-weight: 800;
+}
+
+.mise_evidence-sousTitre{
+    font-weight: 700;
+}
