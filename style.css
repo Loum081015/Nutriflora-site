@@ -133,7 +133,7 @@ p{
 }
 
 .card2{
-    background-color: var(--background-color);
+    background-color: #f0dec8;
     border: 1px solid var(--text-color);
     border-radius: 8px;
     padding-top: 24px;
@@ -177,6 +177,10 @@ p{
 
 .understand__box img{
     margin-top: 24px;
+    background-color: var(--principal-color);
+    border-radius: 16px;
+    padding: 10px;
+    align-self: center;
 }
 
 .understand__box-title{
@@ -184,6 +188,13 @@ p{
     align-items: center;
     gap: 16px;
     flex-direction: column;
+}
+
+.understand_icone{
+    width: 36px;
+    height: 36px;
+    align-self: center;
+    padding: 2px;
 }
 
 .understand__box h3{
@@ -243,7 +254,6 @@ p{
 .situation{
     display: flex;
     flex-direction: column;
-    gap: 40px;
     margin: 0 20px 40px 20px;
 }
 
@@ -251,8 +261,30 @@ p{
     margin-bottom: 16px;
 }
 
-/*Histoire*/
+.situation__title{
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--dark-green);
+}
 
+.situation{
+    background-color: var(--principal-color);
+    border: 1px dashed #ffffff;
+    padding: 24px 32px;
+    border-top-left-radius: 48px;
+    border-top-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 48px;
+}
+
+.line{
+    width: 100%;
+    height: 2px;
+    background-color: #000000;
+    margin: 24px 0;
+}
+
+/*Histoire*/
 .histoire .header__title{
     margin-bottom: 24px;
     padding: 0;
@@ -350,6 +382,7 @@ p{
     top: 54px;
     left: 45%;
     width: 40px;
+    filter:invert(24%) sepia(85%) saturate(1171%) hue-rotate(69deg) brightness(97%) contrast(98%);
 }
 
 .histoire .box h2{
@@ -363,6 +396,7 @@ p{
     left: -10px;
     width: 40px;
     height: auto;
+    filter:invert(24%) sepia(85%) saturate(1171%) hue-rotate(69deg) brightness(97%) contrast(98%);
 }
 
 .immersion, .integration{
@@ -374,7 +408,7 @@ p{
 }
 
 .interface, .realite{
-    text-align: right;
+    text-align: left;
     border-top-left-radius: 16px;
     border-bottom-right-radius: 48px;
     border-top-right-radius: 48px;
