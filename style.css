@@ -430,3 +430,58 @@ p{
 .mise_evidence-sousTitre{
     font-weight: 700;
 }
+
+/*footer*/
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 32px 20px ;
+    font-family : 'Lexend', sans-serif;
+}
+
+.projet{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+}
+
+.projet-titre{
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    color: var(--dark-green);
+    font-weight: 700;
+}
+.projet-texte{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+.infos-perso{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 16px;
+    gap: 8px;
+}
+
+.infos-titre{
+    margin-top: 44px;
+    margin-bottom: 16px;
+}
+
+.lien{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    color: var(--dark-green);
+
+}
+
+.footer img{
+    width: 28px;
+    height: 28px;
+}
