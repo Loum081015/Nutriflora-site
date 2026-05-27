@@ -1,7 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Playwrite+GB+S:ital,wght@0,100..400;1,100..400&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+@import url('typo.css');
 
 :root{
     --background-color: #F2E6D8;
@@ -235,7 +232,7 @@ p{
 .understand__end{
     border-top-left-radius:16px;
     border-bottom-right-radius:48px;
-    border-top-right-radius:48px;
+    border-top-right-radius: 16px;
     border-bottom-left-radius:48px;
     min-height:auto;
     padding: 32px;
@@ -251,6 +248,11 @@ p{
     margin: auto;
 }
 
+.situations{
+    display: flex;
+    flex-direction: column;
+}
+
 .situation{
     display: flex;
     flex-direction: column;
@@ -259,6 +261,9 @@ p{
 
 .situation_gauche--text1, .situation_droite--text1{
     margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
 .situation__title{
@@ -278,6 +283,7 @@ p{
 }
 
 .line{
+    display: inline-block;
     width: 100%;
     height: 2px;
     background-color: #000000;
@@ -435,41 +441,14 @@ p{
 
 .footer{
     display: flex;
-    justify-content: space-between;
-    padding: 32px 20px ;
+    flex-direction: column;
     font-family : 'Lexend', sans-serif;
+    gap: 20px;
 }
-
 .projet{
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    width: 50%;
-}
-
-.projet-titre{
-    font-size: 1.1rem;
-    margin-bottom: 8px;
-    color: var(--dark-green);
-    font-weight: 700;
-}
-.projet-texte{
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    margin-bottom: 16px;
-}
-.infos-perso{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    margin-bottom: 16px;
-    gap: 8px;
-}
-
-.infos-titre{
-    margin-top: 44px;
-    margin-bottom: 16px;
+    gap: 24px;
 }
 
 .lien{
@@ -478,7 +457,8 @@ p{
     align-items: center;
     gap: 8px;
     color: var(--dark-green);
-
+    margin-top: 16px;
+    margin-bottom: 16px;
 }
 
 .footer img{
@@ -486,4 +466,58 @@ p{
     height: 28px;
 }
 
+.projet-section__titre{
+    font-weight: 700;
+    color: var(--dark-green);
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.projet-section1__titre{
+    font-family: "Caveat", cursive;
+    color: var(--dark-green);
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.projet{
+    margin: 40px 20px 0 20px;
+}
+
+.line2{
+    border-bottom: 2px dotted black;
+    margin: 16px 0;
+}
+
+.warning-line{
+    height: 2px;
+    background-color: #000000;
+    margin : 16px 20px;
+}
+
+.warning{
+    margin: 0 20px 40px 20px;
+}
+
 /*Tablette*/
+@media (min-width: 700px){
+    /*Index*/
+    .situations{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+    .line{
+        transform: rotate(90deg);
+    }
+
+    .understand__top, .understand__middle{
+        display: flex;
+        flex-direction: row ;
+        gap: 20px;
+    }
+
+    .footer{
+        margin: 40px auto;
+    }
+}
