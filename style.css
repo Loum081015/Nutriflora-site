@@ -52,6 +52,50 @@ p{
 
 /* telephone*/
 
+/*Nav*/
+.header nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100vw;
+    margin-top: 24px;
+}
+
+.header_nav{
+    margin-right: 20px;
+    display: flex;
+    gap: 24px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo{
+    font-family: "Caveat", cursive;
+    font-size: 2rem;
+    color: var(--dark-green);
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.histoire-lien{
+    font-family: 'Lexend', sans-serif;
+    font-size: 1rem;
+    color: var(--dark-green);
+    padding: 16px 8px;
+}
+
+.header_btn{
+    background-color: var(--btn-color);
+    font-family: 'Lexend', sans-serif;
+    border-radius: 8px;
+    border: 1px solid var(--dark-green);
+    padding: 16px 8px;
+    font-size:1rem;
+}
+
+/*index*/
 .header{
     background-image: url('./assets/images/background_tel.png');
     background-size: cover;
