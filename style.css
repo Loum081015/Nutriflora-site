@@ -566,9 +566,24 @@ p{
         display: flex;
         flex-direction: row;
         align-items: center;
+        gap: 32px;
+    }
+    .situation__gauche, 
+    .situation__droite {
+        flex: 1; 
+    }
+    .situation__gauche--text1, 
+    .situation__droite--text1 {
+        margin-bottom: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
     }
     .line{
-        transform: rotate(90deg);
+        width: 2px;
+        align-self: stretch;
+        margin: 0;
+        height: auto;
     }
 
     .understand__top, .understand__middle{
