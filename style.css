@@ -53,7 +53,7 @@ p{
 /* telephone*/
 
 /*Nav*/
-.header nav{
+.header__nav{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -62,7 +62,7 @@ p{
     margin-top: 24px;
 }
 
-.header_nav{
+.header__menu{
     margin-right: 20px;
     display: flex;
     gap: 24px;
@@ -71,7 +71,7 @@ p{
     justify-content: center;
 }
 
-.logo{
+.header__logo{
     font-family: "Caveat", cursive;
     font-size: 2rem;
     color: var(--dark-green);
@@ -79,20 +79,31 @@ p{
     text-decoration: none;
 }
 
-.histoire-lien{
+.histoire__lien{
     font-family: 'Lexend', sans-serif;
     font-size: 1rem;
     color: var(--dark-green);
     padding: 16px 8px;
 }
 
-.header_btn{
+.header__btn{
     background-color: var(--btn-color);
     font-family: 'Lexend', sans-serif;
     border-radius: 8px;
     border: 1px solid var(--dark-green);
     padding: 16px 8px;
     font-size:1rem;
+}
+
+.header__btn a{
+    color: var(--dark-green);
+    text-decoration: none;
+}
+
+
+.header_nav a{
+    color: var(--dark-green);
+    text-decoration:none ;
 }
 
 /*index*/
@@ -116,7 +127,7 @@ p{
     color: #000000;
 }
 
-.header__title2{
+.explication__titre{
     font-size: 2rem;
     margin: 20px 24px 0 24px ;
 }
@@ -137,7 +148,7 @@ p{
     margin: 20px 0 20px 24px;
 }
 
-.header__btn{
+.explication__btn{
     background-color: var(--btn-color);
     color: var(--text-color);
     font-family: var(--font-text);
@@ -231,7 +242,7 @@ p{
     flex-direction: column;
 }
 
-.understand_icone{
+.understand__icone{
     width: 36px;
     height: 36px;
     align-self: center;
@@ -303,7 +314,7 @@ p{
     margin: 0 20px 40px 20px;
 }
 
-.situation_gauche--text1, .situation_droite--text1{
+.situation__gauche--text1, .situation__droite--text1{
     margin-bottom: 16px;
     display: flex;
     flex-direction: column;
@@ -469,15 +480,15 @@ p{
     background-color: var(--principal-color);
 }
 
-.mise_evidence{
+.mise-evidence{
     color: var(--dark-green);
 }
 
-.mise_evidence-titre{
+.mise-evidence--titre{
     font-weight: 800;
 }
 
-.mise_evidence-sousTitre{
+.mise-evidence--sousTitre{
     font-weight: 700;
 }
 
@@ -510,19 +521,23 @@ p{
     height: 28px;
 }
 
-.projet-section__titre{
+.projet__section--titre{
     font-weight: 700;
     color: var(--dark-green);
     font-size: 1.1rem;
     margin-bottom: 8px;
 }
 
-.projet-section1__titre{
+.projet__section1--titre{
     font-family: "Caveat", cursive;
     color: var(--dark-green);
     font-size: 1.2rem;
     font-weight: 700;
     margin-bottom: 8px;
+}
+
+.projet__section3 p:last-child{
+    margin-bottom: 0;
 }
 .projet{
     margin: 40px 20px 0 20px;
@@ -546,6 +561,7 @@ p{
 /*Tablette*/
 @media (min-width: 700px){
     /*Index*/
+
     .situations{
         display: flex;
         flex-direction: row;
@@ -562,6 +578,42 @@ p{
     }
 
     .footer{
-        margin: 40px auto;
+        margin-top: 40px;
+        padding-top: 40px;
+    }
+
+    .projet__section--lien{
+        margin-bottom: 16px;
+        font-family: var(--font-text);
+        color: var(--text-color);
+        font-size: 1rem;
+        font-weight: 400;
+    }
+
+}
+
+@media (min-width: 1024px){
+
+    .header__title{
+        margin-bottom:80px ;
+    }
+
+    .steps__container{
+        display: flex;
+        flex-direction: row;
+    }
+
+    .projet{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .projet__section3 p:last-child{
+        margin: 0;
+        width: auto;
+    }
+
+    .line2{
+        display: none;
     }
 }
