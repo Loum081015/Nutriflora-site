@@ -1,10 +1,10 @@
 @font-face {
     font-family: 'Caveat';
-    src: url('/assets/typos/Caveat-Bold.eot');
-    src: url('/assets/typos/Caveat-Bold.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/Caveat-Bold.woff2') format('woff2'),
-        url('/assets/typos/Caveat-Bold.woff') format('woff'),
-        url('/assets/typos/Caveat-Bold.ttf') format('truetype');
+    src: url('./assets/typos/Caveat-Bold.eot');
+    src: url('./assets/typos/Caveat-Bold.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/Caveat-Bold.woff2') format('woff2'),
+        url('./assets/typos/Caveat-Bold.woff') format('woff'),
+        url('./assets/typos/Caveat-Bold.ttf') format('truetype');
     font-weight: bold;
     font-style: normal;
     font-display: swap;
@@ -12,11 +12,11 @@
 
 @font-face {
     font-family: 'Caveat';
-    src: url('/assets/typos/Caveat-Medium.eot');
-    src: url('/assets/typos/Caveat-Medium.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/Caveat-Medium.woff2') format('woff2'),
-        url('/assets/typos/Caveat-Medium.woff') format('woff'),
-        url('/assets/typos/Caveat-Medium.ttf') format('truetype');
+    src: url('./assets/typos/Caveat-Medium.eot');
+    src: url('./assets/typos/Caveat-Medium.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/Caveat-Medium.woff2') format('woff2'),
+        url('./assets/typos/Caveat-Medium.woff') format('woff'),
+        url('./assets/typos/Caveat-Medium.ttf') format('truetype');
     font-weight: 500;
     font-style: normal;
     font-display: swap;
@@ -24,11 +24,11 @@
 
 @font-face {
     font-family: 'Caveat';
-    src: url('/assets/typos/Caveat-Regular.eot');
-    src: url('/assets/typos/Caveat-Regular.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/Caveat-Regular.woff2') format('woff2'),
-        url('/assets/typos/Caveat-Regular.woff') format('woff'),
-        url('/assets/typos/Caveat-Regular.ttf') format('truetype');
+    src: url('./assets/typos/Caveat-Regular.eot');
+    src: url('./assets/typos/Caveat-Regular.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/Caveat-Regular.woff2') format('woff2'),
+        url('./assets/typos/Caveat-Regular.woff') format('woff'),
+        url('./assets/typos/Caveat-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -36,11 +36,11 @@
 
 @font-face {
     font-family: 'Caveat';
-    src: url('/assets/typos/Caveat-SemiBold.eot');
-    src: url('/assets/typos/Caveat-SemiBold.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/Caveat-SemiBold.woff2') format('woff2'),
-        url('/assets/typos/Caveat-SemiBold.woff') format('woff'),
-        url('/assets/typos/Caveat-SemiBold.ttf') format('truetype');
+    src: url('./assets/typos/Caveat-SemiBold.eot');
+    src: url('./assets/typos/Caveat-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/Caveat-SemiBold.woff2') format('woff2'),
+        url('./assets/typos/Caveat-SemiBold.woff') format('woff'),
+        url('./assets/typos/Caveat-SemiBold.ttf') format('truetype');
     font-weight: 600;
     font-style: normal;
     font-display: swap;
@@ -48,11 +48,11 @@
 
 @font-face {
     font-family: 'Caveat';
-    src: url('/assets/typos/Caveat-Regular_1.eot');
-    src: url('/assets/typos/Caveat-Regular_1.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/Caveat-Regular_1.woff2') format('woff2'),
-        url('/assets/typos/Caveat-Regular_1.woff') format('woff'),
-        url('/assets/typos/Caveat-Regular_1.ttf') format('truetype');
+    src: url('./assets/typos/Caveat-Regular_1.eot');
+    src: url('./assets/typos/Caveat-Regular_1.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/Caveat-Regular_1.woff2') format('woff2'),
+        url('./assets/typos/Caveat-Regular_1.woff') format('woff'),
+        url('./assets/typos/Caveat-Regular_1.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -60,11 +60,11 @@
 
 @font-face {
     font-family: 'IBM Plex Sans';
-    src: url('/assets/typos/IBMPlexSans-Regular.eot');
-    src: url('/assets/typos/IBMPlexSans-Regular.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/IBMPlexSans-Regular.woff2') format('woff2'),
-        url('/assets/typos/IBMPlexSans-Regular.woff') format('woff'),
-        url('/assets/typos/IBMPlexSans-Regular.ttf') format('truetype');
+    src: url('./assets/typos/IBMPlexSans-Regular.eot');
+    src: url('./assets/typos/IBMPlexSans-Regular.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/IBMPlexSans-Regular.woff2') format('woff2'),
+        url('./assets/typos/IBMPlexSans-Regular.woff') format('woff'),
+        url('./assets/typos/IBMPlexSans-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -72,11 +72,11 @@
 
 @font-face {
     font-family: 'IBM Plex Sans';
-    src: url('/assets/typos/IBMPlexSans-Bold.eot');
-    src: url('/assets/typos/IBMPlexSans-Bold.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/IBMPlexSans-Bold.woff2') format('woff2'),
-        url('/assets/typos/IBMPlexSans-Bold.woff') format('woff'),
-        url('/assets/typos/IBMPlexSans-Bold.ttf') format('truetype');
+    src: url('./assets/typos/IBMPlexSans-Bold.eot');
+    src: url('./assets/typos/IBMPlexSans-Bold.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/IBMPlexSans-Bold.woff2') format('woff2'),
+        url('./assets/typos/IBMPlexSans-Bold.woff') format('woff'),
+        url('./assets/typos/IBMPlexSans-Bold.ttf') format('truetype');
     font-weight: bold;
     font-style: normal;
     font-display: swap;
@@ -84,11 +84,11 @@
 
 @font-face {
     font-family: 'IBM Plex Sans';
-    src: url('/assets/typos/IBMPlexSans-Medium.eot');
-    src: url('/assets/typos/IBMPlexSans-Medium.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/IBMPlexSans-Medium.woff2') format('woff2'),
-        url('/assets/typos/IBMPlexSans-Medium.woff') format('woff'),
-        url('/assets/typos/IBMPlexSans-Medium.ttf') format('truetype');
+    src: url('./assets/typos/IBMPlexSans-Medium.eot');
+    src: url('./assets/typos/IBMPlexSans-Medium.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/IBMPlexSans-Medium.woff2') format('woff2'),
+        url('./assets/typos/IBMPlexSans-Medium.woff') format('woff'),
+        url('./assets/typos/IBMPlexSans-Medium.ttf') format('truetype');
     font-weight: 500;
     font-style: normal;
     font-display: swap;
@@ -96,11 +96,11 @@
 
 @font-face {
     font-family: 'IBM Plex Sans';
-    src: url('/assets/typos/IBMPlexSans-Regular_1.eot');
-    src: url('/assets/typos/IBMPlexSans-Regular_1.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/IBMPlexSans-Regular_1.woff2') format('woff2'),
-        url('/assets/typos/IBMPlexSans-Regular_1.woff') format('woff'),
-        url('/assets/typos/IBMPlexSans-Regular_1.ttf') format('truetype');
+    src: url('./assets/typos/IBMPlexSans-Regular_1.eot');
+    src: url('./assets/typos/IBMPlexSans-Regular_1.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/IBMPlexSans-Regular_1.woff2') format('woff2'),
+        url('./assets/typos/IBMPlexSans-Regular_1.woff') format('woff'),
+        url('./assets/typos/IBMPlexSans-Regular_1.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -108,11 +108,11 @@
 
 @font-face {
     font-family: 'IBM Plex Sans';
-    src: url('/assets/typos/IBMPlexSans-SemiBold.eot');
-    src: url('/assets/typos/IBMPlexSans-SemiBold.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/IBMPlexSans-SemiBold.woff2') format('woff2'),
-        url('/assets/typos/IBMPlexSans-SemiBold.woff') format('woff'),
-        url('/assets/typos/IBMPlexSans-SemiBold.ttf') format('truetype');
+    src: url('./assets/typos/IBMPlexSans-SemiBold.eot');
+    src: url('./assets/typos/IBMPlexSans-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/IBMPlexSans-SemiBold.woff2') format('woff2'),
+        url('./assets/typos/IBMPlexSans-SemiBold.woff') format('woff'),
+        url('./assets/typos/IBMPlexSans-SemiBold.ttf') format('truetype');
     font-weight: 600;
     font-style: normal;
     font-display: swap;
@@ -121,11 +121,11 @@
 
 @font-face {
     font-family: 'Lexend';
-    src: url('/assets/typos/Lexend-Regular.eot');
-    src: url('/assets/typos/Lexend-Regular.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/Lexend-Regular.woff2') format('woff2'),
-        url('/assets/typos/Lexend-Regular.woff') format('woff'),
-        url('/assets/typos/Lexend-Regular.ttf') format('truetype');
+    src: url('./assets/typos/Lexend-Regular.eot');
+    src: url('./assets/typos/Lexend-Regular.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/Lexend-Regular.woff2') format('woff2'),
+        url('./assets/typos/Lexend-Regular.woff') format('woff'),
+        url('./assets/typos/Lexend-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -133,11 +133,11 @@
 
 @font-face {
     font-family: 'Lexend';
-    src: url('/assets/typos/Lexend-Bold.eot');
-    src: url('/assets/typos/Lexend-Bold.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/Lexend-Bold.woff2') format('woff2'),
-        url('/assets/typos/Lexend-Bold.woff') format('woff'),
-        url('/assets/typos/Lexend-Bold.ttf') format('truetype');
+    src: url('./assets/typos/Lexend-Bold.eot');
+    src: url('./assets/typos/Lexend-Bold.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/Lexend-Bold.woff2') format('woff2'),
+        url('./assets/typos/Lexend-Bold.woff') format('woff'),
+        url('./assets/typos/Lexend-Bold.ttf') format('truetype');
     font-weight: bold;
     font-style: normal;
     font-display: swap;
@@ -145,11 +145,11 @@
 
 @font-face {
     font-family: 'Lexend';
-    src: url('/assets/typos/Lexend-ExtraBold.eot');
-    src: url('/assets/typos/Lexend-ExtraBold.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/Lexend-ExtraBold.woff2') format('woff2'),
-        url('/assets/typos/Lexend-ExtraBold.woff') format('woff'),
-        url('/assets/typos/Lexend-ExtraBold.ttf') format('truetype');
+    src: url('./assets/typos/Lexend-ExtraBold.eot');
+    src: url('./assets/typos/Lexend-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/Lexend-ExtraBold.woff2') format('woff2'),
+        url('./assets/typos/Lexend-ExtraBold.woff') format('woff'),
+        url('./assets/typos/Lexend-ExtraBold.ttf') format('truetype');
     font-weight: bold;
     font-style: normal;
     font-display: swap;
@@ -158,11 +158,11 @@
 
 @font-face {
     font-family: 'Lexend';
-    src: url('/assets/typos/Lexend-SemiBold.eot');
-    src: url('/assets/typos/Lexend-SemiBold.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/Lexend-SemiBold.woff2') format('woff2'),
-        url('/assets/typos/Lexend-SemiBold.woff') format('woff'),
-        url('/assets/typos/Lexend-SemiBold.ttf') format('truetype');
+    src: url('./assets/typos/Lexend-SemiBold.eot');
+    src: url('./assets/typos/Lexend-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/Lexend-SemiBold.woff2') format('woff2'),
+        url('./assets/typos/Lexend-SemiBold.woff') format('woff'),
+        url('./assets/typos/Lexend-SemiBold.ttf') format('truetype');
     font-weight: 600;
     font-style: normal;
     font-display: swap;
@@ -170,11 +170,11 @@
 
 @font-face {
     font-family: 'Lexend';
-    src: url('/assets/typos/Lexend-Medium.eot');
-    src: url('/assets/typos/Lexend-Medium.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/Lexend-Medium.woff2') format('woff2'),
-        url('/assets/typos/Lexend-Medium.woff') format('woff'),
-        url('/assets/typos/Lexend-Medium.ttf') format('truetype');
+    src: url('./assets/typos/Lexend-Medium.eot');
+    src: url('./assets/typos/Lexend-Medium.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/Lexend-Medium.woff2') format('woff2'),
+        url('./assets/typos/Lexend-Medium.woff') format('woff'),
+        url('./assets/typos/Lexend-Medium.ttf') format('truetype');
     font-weight: 500;
     font-style: normal;
     font-display: swap;
@@ -182,11 +182,11 @@
 
 @font-face {
     font-family: 'Lexend';
-    src: url('/assets/typos/Lexend-Black.eot');
-    src: url('/assets/typos/Lexend-Black.eot?#iefix') format('embedded-opentype'),
-        url('/assets/typos/Lexend-Black.woff2') format('woff2'),
-        url('/assets/typos/Lexend-Black.woff') format('woff'),
-        url('/assets/typos/Lexend-Black.ttf') format('truetype');
+    src: url('./assets/typos/Lexend-Black.eot');
+    src: url('./assets/typos/Lexend-Black.eot?#iefix') format('embedded-opentype'),
+        url('./assets/typos/Lexend-Black.woff2') format('woff2'),
+        url('./assets/typos/Lexend-Black.woff') format('woff'),
+        url('./assets/typos/Lexend-Black.ttf') format('truetype');
     font-weight: 900;
     font-style: normal;
     font-display: swap;
